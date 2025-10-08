@@ -1,0 +1,17 @@
+# Core Dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.2.post1
+langchain-community>=0.0.10
+composio-langchain>=0.3.0
+composio-core>=0.3.0
+
+# Frontend
+streamlit>=1.29.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+requests>=2.31.0
+
+# Optional: For local models (Ollama)
+langchain-ollama>=0.0.1
